@@ -1,4 +1,4 @@
-<div align="center">
+<div>
   <h1>Hey, I'm Berat 👋</h1>
   <p><b>Software Engineer · Systems Programming Enthusiast · Open Source</b></p>
   <p><i>Curious about what happens beneath the abstractions.</i></p>
